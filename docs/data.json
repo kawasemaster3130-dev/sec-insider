@@ -1,17 +1,17 @@
 {
  "app": "SECインサイダー",
  "version": "1.6",
- "generated_at": "2026-12-11T06:00:05Z",
- "generated_at_jst": "2026-12-11 15:00",
+ "generated_at": "2026-12-11T23:44:54Z",
+ "generated_at_jst": "2026-12-12 08:44",
  "window_days": 30,
  "window_from": "2026-11-12",
  "window_to": "2026-12-11",
  "data_first_filing": "2026-11-12",
  "data_last_filing": "2026-12-04",
  "usdjpy": 161.2,
- "usdjpy_asof": "2026-12-10",
+ "usdjpy_asof": "2026-12-11",
  "usdjpy_asof_jst": "",
- "usdjpy_asof_label": "12/10 の欧州中央銀行の参照レート",
+ "usdjpy_asof_label": "12/11 の欧州中央銀行の参照レート",
  "source": "SEC の公開データベース（EDGAR）の Form 4",
  "partial": false,
  "thresholds": {
@@ -650,7 +650,7 @@
    "listed": 0,
    "filings": 0,
    "no_index": true,
-   "holiday": false,
+   "holiday": true,
    "have": true
   },
   {
