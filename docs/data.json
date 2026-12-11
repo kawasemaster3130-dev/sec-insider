@@ -1,11 +1,11 @@
 {
  "app": "SECインサイダー",
  "version": "1.6",
- "generated_at": "2026-12-10T23:07:00Z",
- "generated_at_jst": "2026-12-11 08:07",
+ "generated_at": "2026-12-11T06:00:05Z",
+ "generated_at_jst": "2026-12-11 15:00",
  "window_days": 30,
- "window_from": "2026-11-11",
- "window_to": "2026-12-10",
+ "window_from": "2026-11-12",
+ "window_to": "2026-12-11",
  "data_first_filing": "2026-11-12",
  "data_last_filing": "2026-12-04",
  "usdjpy": 161.2,
@@ -445,17 +445,6 @@
  ],
  "daily": [
   {
-   "date": "2026-11-11",
-   "buys": 0,
-   "insider_buys": 0,
-   "usd": 0.0,
-   "listed": 0,
-   "filings": 0,
-   "no_index": true,
-   "holiday": true,
-   "have": true
-  },
-  {
    "date": "2026-11-12",
    "buys": 144,
    "insider_buys": 118,
@@ -677,6 +666,17 @@
   },
   {
    "date": "2026-12-10",
+   "buys": 0,
+   "insider_buys": 0,
+   "usd": 0.0,
+   "listed": 0,
+   "filings": 0,
+   "no_index": true,
+   "holiday": false,
+   "have": true
+  },
+  {
+   "date": "2026-12-11",
    "buys": 0,
    "insider_buys": 0,
    "usd": 0.0,
