@@ -1,8 +1,8 @@
 {
  "app": "SECインサイダー",
  "version": "1.6",
- "generated_at": "2026-12-12T05:59:05Z",
- "generated_at_jst": "2026-12-12 14:59",
+ "generated_at": "2026-12-12T22:29:04Z",
+ "generated_at_jst": "2026-12-13 07:29",
  "window_days": 30,
  "window_from": "2026-11-13",
  "window_to": "2026-12-12",
@@ -639,7 +639,7 @@
    "listed": 0,
    "filings": 0,
    "no_index": true,
-   "holiday": false,
+   "holiday": true,
    "have": true
   },
   {
